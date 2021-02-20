@@ -1,4 +1,4 @@
-# Welcome to the *as a user, i...* wiki page! 
-## Navigation
+# Welcome to the *as a user, i...* wiki page! \
+
 - [Home](./home)
 - [Database Schema](./database-schema)
